@@ -1,0 +1,12 @@
+{
+  "name": "nbea-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website for the North Bangalore Ex-Servicemen Association (nbea.in)",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --serve"
+  },
+  "engines": { "node": ">=18" }
+}

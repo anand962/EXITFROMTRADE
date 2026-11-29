@@ -1,0 +1,37 @@
+{
+  "name": "North Bangalore Ex-Servicemen Association",
+  "shortName": "NBEA",
+  "motto": "Once a Soldier, Always a Soldier",
+  "url": "https://www.nbea.in",
+  "registration": "DRBN/SOR/145/2012-13",
+  "founded": "10 July 2010",
+  "registered": "25 June 2012",
+  "email": "contact@nbea.in",
+  "phone": "+91 94485 70508",
+  "phoneHref": "+919448570508",
+  "facebook": "",
+  "formEndpoint": "",
+  "registeredOffice": {
+    "lines": ["No. 10 & 11, Krupa Complex", "Kalathur Layout, Gangamma Circle", "Jalahalli East, Bengaluru 560013"],
+    "maps": "https://www.google.com/maps/search/?api=1&query=Krupa+Complex+Kalathur+Layout+Gangamma+Circle+Jalahalli+Bengaluru+560013"
+  },
+  "office": {
+    "lines": ["No. 19/2A, Shanthi Niketan Layout", "Laxmipura Cross", "Bengaluru 560097"],
+    "maps": "https://www.google.com/maps/search/?api=1&query=Shanthi+Niketan+Layout+Laxmipura+Cross+Bengaluru+560097"
+  },
+  "stats": [
+    { "value": "1,130", "label": "Members" },
+    { "value": "85", "label": "Events conducted" },
+    { "value": "2010", "label": "Serving since" },
+    { "value": "3", "label": "Services: Army, Navy, Air Force" }
+  ],
+  "bank": {
+    "bank": "Canara Bank",
+    "branch": "Jalahalli",
+    "accountName": "North Bangalore Ex-Servicemen Association",
+    "accountNumber": "04442010120595",
+    "ifsc": "CNRB0010444"
+  },
+  "upiId": "",
+  "upiQr": ""
+}

@@ -1,0 +1,21 @@
+{
+  "asOf": "September 2023",
+  "source": "NBEA appeal letter, 4 September 2023",
+  "patrons": [
+    { "role": "Chief Patron", "name": "Lt Gen C.R. Sampath Kumar", "note": "PVSM, AVSM, VSM (Retd). Former Military Secretary to the President of India" },
+    { "role": "Founder Chairman", "name": "Vet. Manav Ratna, Dr (Hc) P.G.K. Nair", "note": "" }
+  ],
+  "advisors": [
+    { "role": "Advisor", "name": "Wg Cdr P.V. Achuthan (Retd)" },
+    { "role": "Advisor", "name": "Sqn Ldr K.V. Raghavan (Retd)" }
+  ],
+  "bearers": [
+    { "role": "President", "name": "Vet Pralhad Kulkarni" },
+    { "role": "Vice President", "name": "Vet D. Pushparajan" },
+    { "role": "Secretary", "name": "Vet V. Durgaidass" },
+    { "role": "Joint Secretary", "name": "Vet Rajagopal" },
+    { "role": "Treasurer", "name": "Vet Raj Bahadur" },
+    { "role": "Joint Treasurer", "name": "Vet Ramakanth Mahakud" },
+    { "role": "Internal Auditor", "name": "Vet Narendra Kumar" }
+  ]
+}
